@@ -1,0 +1,11 @@
+asset_class,damage_state,idle_days_mean,repair_days_mean,total_days_mean,total_days_sd,source
+road_link,none,0.0,0.0,0.0,0.0,"no damage state, no restoration required"
+road_link,minor,0.1,0.4,0.5,0.3,"PLACEHOLDER default. Inundated pavement reopened once water recedes and debris is cleared. Replace with the RITIS-derived empirical distribution."
+road_link,moderate,0.3,1.7,2.0,1.0,"PLACEHOLDER default. Replace with the RITIS-derived empirical distribution."
+road_link,extensive,1.0,6.0,7.0,3.0,"PLACEHOLDER default. Shoulder or subgrade washout requiring reconstruction. Replace with the RITIS-derived empirical distribution."
+road_link,complete,3.0,18.0,21.0,9.0,"PLACEHOLDER default. Structural or bridge loss. Replace with the RITIS-derived empirical distribution."
+water_link,none,0.0,0.0,0.0,0.0,"no damage state, no restoration required"
+water_link,minor,0.1,0.4,0.5,0.3,"PLACEHOLDER. Navigable waterway closure while debris clears."
+water_link,moderate,0.3,1.7,2.0,1.0,"PLACEHOLDER."
+water_link,extensive,1.0,6.0,7.0,3.0,"PLACEHOLDER."
+water_link,complete,3.0,18.0,21.0,9.0,"PLACEHOLDER."

@@ -1,0 +1,6 @@
+asset_class,damage_state,idle_days_mean,repair_days_mean,total_days_mean,total_days_sd,source
+intermodal_terminal,none,0.0,0.0,0.0,0.0,"no damage state, no restoration required"
+intermodal_terminal,minor,0.5,2.5,3.0,1.0,"terminal yard track and paved handling area are the flood-vulnerable components; restoration proxied by the rail-embankment distribution scaled to yard-track repair lengths. Replace with HAZUS railway-facility (RLF) restoration functions if the tables are available."
+intermodal_terminal,moderate,1.0,5.0,6.0,2.0,"same proxy as above"
+intermodal_terminal,extensive,2.5,12.5,15.0,5.0,"same proxy as above"
+intermodal_terminal,complete,5.0,30.0,35.0,12.0,"same proxy as above"

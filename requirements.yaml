@@ -1,0 +1,33 @@
+# Environment for the Virginia rail freight flood model.
+# Tested on Python 3.13.  Versions are lower bounds, not pins.
+#
+#   conda env create -f requirements.yaml && conda activate assip-freight
+#   python3 main.py --install        # pip equivalent, no conda needed
+#
+# The FEMA flood-zone lookup in lib/nfhl.py uses urllib from the standard
+# library, so there is no HTTP dependency to install.
+
+name: assip-freight
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python>=3.11
+
+  # core numerics
+  - numpy>=1.26
+  - pandas>=2.2
+  - scipy>=1.11          # csgraph.dijkstra, the shortest-path core
+
+  # geospatial
+  - geopandas>=1.0
+  - shapely>=2.0
+  - pyogrio>=0.9         # geopandas reads the USDOT layers through this
+  - pyproj>=3.6
+
+  # output
+  - matplotlib>=3.8      # figures.py
+  - pillow>=10.0         # make_report.py downscales figures before
+                         # embedding them; without it report.html is
+                         # 17 MB instead of 3

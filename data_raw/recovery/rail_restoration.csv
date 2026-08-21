@@ -1,0 +1,11 @@
+asset_class,damage_state,idle_days_mean,repair_days_mean,total_days_mean,total_days_sd,source
+rail_embankment,none,0.0,0.0,0.0,0.0,"no damage state, no restoration required"
+rail_embankment,minor,1.0,6.7,7.7,2.3,"Climate-resilient railway networks: a resource-aware framework (2025) - rail embankment scour, Mobile/Baldwin Counties AL freight rail case study"
+rail_embankment,moderate,1.2,8.4,9.6,2.9,"Climate-resilient railway networks (2025) - rail embankment scour"
+rail_embankment,extensive,2.8,13.3,16.1,4.8,"Climate-resilient railway networks (2025) - rail embankment scour"
+rail_embankment,complete,5.9,25.1,31.0,9.3,"Climate-resilient railway networks (2025) - rail embankment scour"
+rail_bridge,none,0.0,0.0,0.0,0.0,"no damage state, no restoration required"
+rail_bridge,minor,3.5,32.0,35.5,10.7,"Climate-resilient railway networks (2025) - shallow-foundation rail bridge scour, reported minor mean"
+rail_bridge,moderate,6.0,59.0,65.0,19.5,"geometric interpolation between the reported minor (35.5 d) and complete (219 d) shallow-foundation bridge scour means"
+rail_bridge,extensive,11.0,108.0,119.0,35.7,"geometric interpolation between the reported minor (35.5 d) and complete (219 d) shallow-foundation bridge scour means"
+rail_bridge,complete,20.0,199.0,219.0,65.7,"Climate-resilient railway networks (2025) - shallow-foundation rail bridge scour, reported complete mean"
